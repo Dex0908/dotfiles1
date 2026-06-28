@@ -1,0 +1,12 @@
+[2026-06-20 04:27:43.370][verbose] Chromium sandbox is enabled
+[2026-06-20 04:27:43.371][info] Running version 2026.2
+[2026-06-20 04:27:43.570][info] Detected locale: en-US
+[2026-06-20 04:27:43.691][info] Verified socket ownership
+[2026-06-20 04:27:43.692][info] Connected to the daemon
+[2026-06-20 04:27:44.100][info] Skip autoconnect because GUI setting is disabled
+[2026-06-20 04:27:44.288][error] Failed to check autostart file: ENOENT: no such file or directory, access '/home/soryu/.config/autostart/mullvad-vpn.desktop'
+[2026-06-20 04:31:52.261][info] Disconnected the tunnel
+[2026-06-20 04:31:52.262][info] before-quit received
+[2026-06-20 04:31:52.263][info] Quit initiated
+[2026-06-20 04:31:52.264][info] Unsubscribed from the daemon events
+[2026-06-20 04:31:52.266][verbose] GRPC Channel connectivity state changed to 4

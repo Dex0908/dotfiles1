@@ -1,0 +1,5 @@
+[2026-06-21 16:31:51.693][info] setAccountExpiry(undefined) called at 2026-06-21T14:31:51.692Z
+[2026-06-21 16:31:51.694][verbose] Tunnel state: disconnected
+[2026-06-21 16:31:51.695][verbose] Initial: Wrong content height: 597, expected 568
+[2026-06-21 16:31:51.803][verbose] Map canvas scale factor: 1, using: 1
+[2026-06-21 16:31:52.118][info] setAccountExpiry(2026-07-15T17:50:09.000Z) called at 2026-06-21T14:31:52.118Z

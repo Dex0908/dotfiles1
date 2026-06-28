@@ -1,0 +1,11 @@
+<application>
+  <component name="DimensionService">
+    <location key="WELCOME_SCREEN.0.0.1920.1080" x="983" y="533" />
+  </component>
+  <component name="WindowStateApplicationService">
+    <state x="983" y="533" key="WELCOME_SCREEN" timestamp="1782026930421">
+      <screen x="0" y="0" width="1920" height="1080" />
+    </state>
+    <state x="983" y="533" key="WELCOME_SCREEN/0.0.1920.1080" timestamp="1782026930421" />
+  </component>
+</application>
